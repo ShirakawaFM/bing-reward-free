@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg?v=3" alt="Bing-reward FREE：把每日 Rewards 任务交给自动巡航" width="100%" />
+<img src=".github/media/cover.svg" width="100%" alt="Bing Rewards · Tasks / Schedule / Status" />
 
-**把每日 Rewards 任务，交给自动巡航。**
+**在 Windows 桌面查看每日任务、计划时间和执行状态。自动化可能违反 Microsoft Rewards 条款，使用前请先了解相关风险。**
+
+[下载](#下载)　 · 　[界面预览](#界面预览)　 · 　[配置说明](#配置说明)
 
 Windows 桌面端 · 复用本机 Edge 登录态 · 基础规则开箱即用 · 进阶模式交给 DeepSeek
 
@@ -978,4 +980,4 @@ SHA256：bfe452876767cfc2605eb0ad3afc1b771db361c9355788928bb89931614880ab
 
 **Bing-reward FREE** is a local-first Windows desktop assistant for Microsoft Rewards daily tasks. It reuses your local Edge session, opens the Rewards earn page on a schedule, completes common quiz / poll / read cards with built-in heuristics, and claims only explicit “Claim” rewards. An optional advanced mode sends an indexed list of up to 140 interactive elements to DeepSeek (or any OpenAI-compatible endpoint) for step-by-step decisions, with domain and high-risk-text guards. An optional one-switch mode registers the app for the current Windows user's startup and exits the tray and backend after a successful scheduled run; manual runs and failed runs keep it alive. Everything runs on `127.0.0.1`; cookies, logs, screenshots and API keys stay on your machine. It is not affiliated with Microsoft, and automating Rewards may violate Microsoft's terms of service. Use at your own risk. Requires Windows 10/11 and Edge; the release EXE is unsigned.
 
-<img src="assets/footer.svg" alt="ShirakawaFM / 白川方明" width="100%" />
+<img src=".github/media/signature.svg" width="100%" alt="ShirakawaFM" />
