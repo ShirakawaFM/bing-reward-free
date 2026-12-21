@@ -1,1 +1,145 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420"><title>Bing Rewards · 每日任务  /  Windows 桌面端</title><defs><linearGradient id="sky" x2="0" y2="1"><stop offset="0" stop-color="#11377a"/><stop offset="0.5" stop-color="#529bee"/><stop offset="1" stop-color="#ffdb9d"/></linearGradient><linearGradient id="a" x2="0" y2="1"><stop offset="0" stop-color="#fff4b3"/><stop offset="1" stop-color="#fc795e"/></linearGradient><linearGradient id="shade"><stop stop-color="#090a1c"/><stop offset=".43" stop-color="#090a1c" stop-opacity=".86"/><stop offset=".7" stop-color="#090a1c" stop-opacity="0"/></linearGradient><filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence baseFrequency=".61" numOctaves="3" stitchTiles="stitch" type="fractalNoise"/><feColorMatrix type="saturate" values="0"/></filter></defs><style>@media (prefers-reduced-motion:no-preference){.gl0{animation:gl0 2s ease-in-out 0s infinite alternate}@keyframes gl0{from{opacity:.14}to{opacity:.74}}.wing0{animation:wing0 1s ease-in-out 0s infinite alternate}@keyframes wing0{to{transform:scaleY(-.55)}}.fall0{animation:fall0 8s linear -3s infinite }@keyframes fall0{from{transform:translate(160px,-110px)}to{transform:translate(-320px,510px)}}.gl1{animation:gl1 3s ease-in-out -1s infinite alternate}@keyframes gl1{from{opacity:.14}to{opacity:.74}}.wing1{animation:wing1 1.3s ease-in-out -1s infinite alternate}@keyframes wing1{to{transform:scaleY(-.55)}}.fall1{animation:fall1 11s linear -7s infinite }@keyframes fall1{from{transform:translate(160px,-110px)}to{transform:translate(-320px,510px)}}.gl2{animation:gl2 4s ease-in-out -2s infinite alternate}@keyframes gl2{from{opacity:.14}to{opacity:.74}}.wing2{animation:wing2 1.6s ease-in-out -2s infinite alternate}@keyframes wing2{to{transform:scaleY(-.55)}}.fall2{animation:fall2 14s linear -11s infinite }@keyframes fall2{from{transform:translate(160px,-110px)}to{transform:translate(-320px,510px)}}.cloud{animation:cloud 14s ease-in-out 0s infinite alternate}@keyframes cloud{to{transform:translateX(-85px)}}.float{animation:float 4s ease-in-out 0s infinite alternate}@keyframes float{to{transform:translateY(-16px)}}.wave{animation:wave 3s ease-in-out 0s infinite alternate}@keyframes wave{to{transform:translateX(21px) scaleX(.96)}}.turn{animation:turn 30s linear 0s infinite }@keyframes turn{to{transform:rotate(360deg)}}.flow{animation:flow 4s linear 0s infinite }@keyframes flow{to{stroke-dashoffset:-480}}}</style><rect x="0" y="0" width="1200" height="420" fill="url(#sky)" opacity="1"/><ellipse cx="946" cy="162" rx="102" ry="102" fill="url(#a)"/><g transform="" class="gl1" opacity="0.14"><ellipse cx="946" cy="162" rx="116" ry="116" fill="url(#a)"/></g><g transform="" class="cloud" opacity="0.52"><ellipse cx="695" cy="184" rx="109" ry="4" fill="#fff8e9"/><ellipse cx="763" cy="115" rx="134" ry="4" fill="#fff8e9"/><ellipse cx="1078" cy="159" rx="115" ry="1" fill="#fff8e9"/><ellipse cx="906" cy="140" rx="132" ry="4" fill="#fff8e9"/><ellipse cx="865" cy="164" rx="115" ry="3" fill="#fff8e9"/><ellipse cx="1223" cy="91" rx="34" ry="1" fill="#fff8e9"/><ellipse cx="992" cy="172" rx="145" ry="5" fill="#fff8e9"/><ellipse cx="1078" cy="113" rx="65" ry="2" fill="#fff8e9"/><ellipse cx="1025" cy="183" rx="41" ry="3" fill="#fff8e9"/><ellipse cx="1120" cy="111" rx="146" ry="3" fill="#fff8e9"/><ellipse cx="1344" cy="102" rx="48" ry="4" fill="#fff8e9"/><ellipse cx="1336" cy="186" rx="65" ry="3" fill="#fff8e9"/><ellipse cx="1048" cy="173" rx="142" ry="3" fill="#fff8e9"/><ellipse cx="1026" cy="101" rx="84" ry="2" fill="#fff8e9"/><ellipse cx="1035" cy="107" rx="136" ry="5" fill="#fff8e9"/><ellipse cx="1286" cy="136" rx="32" ry="5" fill="#fff8e9"/><ellipse cx="1034" cy="153" rx="82" ry="2" fill="#fff8e9"/><ellipse cx="961" cy="102" rx="33" ry="4" fill="#fff8e9"/></g><path fill="#5878ac" d="M0 430V196L0 196L31 242L62 234L93 258L124 247L155 234L186 238L217 223L248 245L279 204L310 210L341 205L372 175L403 198L434 192L465 174L496 181L527 183L558 220L589 206L620 232L651 232L682 244L713 252L744 261L775 262L806 229L837 233L868 199L899 216L930 208L961 193L992 182L1023 193L1054 175L1085 190L1116 182L1147 217L1178 221L1209 244L1240 229V430Z" /><path fill="#325885" d="M0 430V233L0 270L31 273L62 267L93 247L124 245L155 246L186 227L217 228L248 229L279 207L310 236L341 246L372 235L403 248L434 247L465 274L496 271L527 287L558 299L589 298L620 261L651 280L682 247L713 253L744 232L775 235L806 206L837 217L868 212L899 215L930 218L961 233L992 249L1023 269L1054 276L1085 280L1116 284L1147 296L1178 289L1209 260L1240 255V430Z" /><path fill="#254578" d="M395 407L744 178L777 200L872 88L1099 310L1200 205V420Z" /><path fill="#fff8e9" d="M770 211L872 88L1019 232L902 166L922 212L858 152L861 181L833 169Z" /><path fill="#a5c5f4" d="M872 88L807 316L858 152L864 184L830 159Z" /><path fill="#153263" d="M0 430V310L0 315L31 320L62 347L93 357L124 351L155 364L186 349L217 336L248 350L279 319L310 330L341 315L372 290L403 307L434 283L465 300L496 310L527 303L558 319L589 314L620 333L651 355L682 354L713 361L744 348L775 361L806 343L837 322L868 318L899 309L930 315L961 300L992 295L1023 299L1054 310L1085 292L1116 318L1147 328L1178 327L1209 325L1240 334V430Z" /><path fill="#0c2347" d="M0 430V347L0 384L31 369L62 378L93 367L124 361L155 338L186 349L217 344L248 331L279 326L310 336L341 356L372 343L403 368L434 375L465 365L496 378L527 385L558 383L589 395L620 375L651 375L682 368L713 355L744 353L775 329L806 331L837 342L868 321L899 342L930 359L961 365L992 363L1023 381L1054 376L1085 372L1116 383L1147 401L1178 381L1209 366L1240 369V430Z" /><g transform="translate(1060 111) rotate(0) scale(1)" class="" opacity="1"><g transform="" class="float" opacity="1"><ellipse cx="0" cy="0" rx="55" ry="60" fill="#d33a36"/><ellipse cx="0" cy="0" rx="40" ry="60" fill="#fff8e9"/><ellipse cx="0" cy="0" rx="21" ry="60" fill="#f95538"/><path fill="#c63336" d="M-42 38L-10 76H10L42 38L0 58Z" /><rect x="-10" y="80" width="20" height="14" fill="#161521" opacity="1"/></g></g><g transform="" class="cloud" opacity="1"><g transform="translate(547 95) rotate(0) scale(0.95)" class="" opacity="1"><g transform="translate(22 25) rotate(-3) scale(0.4)" class="" opacity="1"><g transform="" class="wing0" opacity="1"><path fill="#fff8e9" d="M-18 -6Q-6 -6 0 0Q7 -10 20 -9Q8 -6 0 4Q-9 -4 -18 -6" /></g></g><g transform="translate(7 12) rotate(9) scale(0.3)" class="" opacity="1"><g transform="" class="wing1" opacity="1"><path fill="#fff8e9" d="M-18 -6Q-6 -6 0 0Q7 -10 20 -9Q8 -6 0 4Q-9 -4 -18 -6" /></g></g><g transform="translate(182 4) rotate(-5) scale(0.5)" class="" opacity="1"><g transform="" class="wing2" opacity="1"><path fill="#fff8e9" d="M-18 -6Q-6 -6 0 0Q7 -10 20 -9Q8 -6 0 4Q-9 -4 -18 -6" /></g></g><g transform="translate(140 54) rotate(-15) scale(0.7)" class="" opacity="1"><g transform="" class="wing0" opacity="1"><path fill="#fff8e9" d="M-18 -6Q-6 -6 0 0Q7 -10 20 -9Q8 -6 0 4Q-9 -4 -18 -6" /></g></g><g transform="translate(112 39) rotate(-2) scale(0.3)" class="" opacity="1"><g transform="" class="wing1" opacity="1"><path fill="#fff8e9" d="M-18 -6Q-6 -6 0 0Q7 -10 20 -9Q8 -6 0 4Q-9 -4 -18 -6" /></g></g><g transform="translate(1 48) rotate(11) scale(0.3)" class="" opacity="1"><g transform="" class="wing2" opacity="1"><path fill="#fff8e9" d="M-18 -6Q-6 -6 0 0Q7 -10 20 -9Q8 -6 0 4Q-9 -4 -18 -6" /></g></g><g transform="translate(220 8) rotate(-2) scale(0.6)" class="" opacity="1"><g transform="" class="wing0" opacity="1"><path fill="#fff8e9" d="M-18 -6Q-6 -6 0 0Q7 -10 20 -9Q8 -6 0 4Q-9 -4 -18 -6" /></g></g><g transform="translate(134 17) rotate(-1) scale(0.8999999999999999)" class="" opacity="1"><g transform="" class="wing1" opacity="1"><path fill="#fff8e9" d="M-18 -6Q-6 -6 0 0Q7 -10 20 -9Q8 -6 0 4Q-9 -4 -18 -6" /></g></g></g></g><rect x="0" y="0" width="1200" height="420" fill="url(#shade)" opacity="1"/><text x="53" y="66" fill="#fff8e9" font-family="Arial, sans-serif" font-size="17" letter-spacing="3" font-weight="700">SHIRAKAWA   /   FM</text><rect x="299" y="58" width="63" height="1" fill="#fff8e9" opacity="1"/><text x="381" y="66" fill="#ffdf91" font-family="Arial, sans-serif" font-size="16" letter-spacing="2" font-weight="700">VOL. 06</text><text x="48" y="224" fill="#fff8e9" font-family="Arial, sans-serif" font-size="87" letter-spacing="-5" font-weight="800">Bing Rewards</text><text x="55" y="275" fill="#fff8e9" font-family="Microsoft YaHei, sans-serif" font-size="24" letter-spacing="2" font-weight="500">每日任务  /  Windows 桌面端</text><rect x="55" y="350" width="39" height="6" fill="#ffdf91" opacity="1"/><text x="111" y="360" fill="#fff8e9" font-family="Arial, sans-serif" font-size="15" letter-spacing="3" font-weight="700">WINDOWS DESKTOP</text><rect width="100%" height="100%" filter="url(#grain)" opacity=".1"/></svg>
+<svg role="img" xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<title>Bing Rewards · 每日任务  /  Windows 桌面端</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1">
+<stop offset="0" stop-color="#11377a"/>
+<stop offset="0.5" stop-color="#529bee"/>
+<stop offset="1" stop-color="#ffdb9d"/>
+</linearGradient>
+<linearGradient id="a" x2="0" y2="1">
+<stop offset="0" stop-color="#fff4b3"/>
+<stop offset="1" stop-color="#fc795e"/>
+</linearGradient>
+<linearGradient id="shade">
+<stop stop-color="#090a1c"/>
+<stop offset=".43" stop-color="#090a1c" stop-opacity=".86"/>
+<stop offset=".7" stop-color="#090a1c" stop-opacity="0"/>
+</linearGradient>
+<filter id="grain" x="0" y="0" width="100%" height="100%">
+<feTurbulence baseFrequency=".61" numOctaves="3" stitchTiles="stitch" type="fractalNoise"/>
+<feColorMatrix type="saturate" values="0"/>
+</filter>
+</defs>
+<style>@media (prefers-reduced-motion:no-preference){.wing0{animation:wing0 1s ease-in-out 0s infinite alternate}@keyframes wing0{to{transform:scaleY(-.55)}}
+.gl1{animation:gl1 3s ease-in-out -1s infinite alternate}@keyframes gl1{from{opacity:.14}to{opacity:.74}}
+.wing1{animation:wing1 1.3s ease-in-out -1s infinite alternate}@keyframes wing1{to{transform:scaleY(-.55)}}
+.wing2{animation:wing2 1.6s ease-in-out -2s infinite alternate}@keyframes wing2{to{transform:scaleY(-.55)}}
+.cloud{animation:cloud 14s ease-in-out 0s infinite alternate}@keyframes cloud{to{transform:translateX(-85px)}}
+.float{animation:float 4s ease-in-out 0s infinite alternate}@keyframes float{to{transform:translateY(-16px)}}
+.cue0{animation:cue0 9s ease-in-out 0s infinite}@keyframes cue0{0%{transform:translate(23px,0) rotate(0deg) translate(-23px,0)}100%{transform:translate(23px,0) rotate(360deg) translate(-23px,0)}}
+.cue1{animation:cue1 6s ease-in-out 0s infinite}@keyframes cue1{0%,5%{stroke-dashoffset:1}22%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
+.cue2{animation:cue2 6s ease-in-out 0s infinite}@keyframes cue2{0%,24%{stroke-dashoffset:1}41%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
+.cue3{animation:cue3 6s ease-in-out 0s infinite}@keyframes cue3{0%,43%{stroke-dashoffset:1}60%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}}</style>
+<rect x="0" y="0" width="1200" height="420" fill="url(#sky)"/>
+<ellipse cx="946" cy="162" rx="102" ry="102" fill="url(#a)"/>
+<g class="gl1" opacity="0.14">
+<ellipse cx="946" cy="162" rx="116" ry="116" fill="url(#a)"/>
+</g>
+<g class="cloud" opacity="0.52">
+<ellipse cx="695" cy="184" rx="109" ry="4" fill="#fff8e9"/>
+<ellipse cx="763" cy="115" rx="134" ry="4" fill="#fff8e9"/>
+<ellipse cx="1078" cy="159" rx="115" ry="1" fill="#fff8e9"/>
+<ellipse cx="906" cy="140" rx="132" ry="4" fill="#fff8e9"/>
+<ellipse cx="865" cy="164" rx="115" ry="3" fill="#fff8e9"/>
+<ellipse cx="1223" cy="91" rx="34" ry="1" fill="#fff8e9"/>
+<ellipse cx="992" cy="172" rx="145" ry="5" fill="#fff8e9"/>
+<ellipse cx="1078" cy="113" rx="65" ry="2" fill="#fff8e9"/>
+<ellipse cx="1025" cy="183" rx="41" ry="3" fill="#fff8e9"/>
+<ellipse cx="1120" cy="111" rx="146" ry="3" fill="#fff8e9"/>
+<ellipse cx="1344" cy="102" rx="48" ry="4" fill="#fff8e9"/>
+<ellipse cx="1336" cy="186" rx="65" ry="3" fill="#fff8e9"/>
+<ellipse cx="1048" cy="173" rx="142" ry="3" fill="#fff8e9"/>
+<ellipse cx="1026" cy="101" rx="84" ry="2" fill="#fff8e9"/>
+<ellipse cx="1035" cy="107" rx="136" ry="5" fill="#fff8e9"/>
+<ellipse cx="1286" cy="136" rx="32" ry="5" fill="#fff8e9"/>
+<ellipse cx="1034" cy="153" rx="82" ry="2" fill="#fff8e9"/>
+<ellipse cx="961" cy="102" rx="33" ry="4" fill="#fff8e9"/>
+</g>
+<path fill="#5878ac" d="M0 430V196L0 196L31 242L62 234L93 258L124 247L155 234L186 238L217 223L248 245L279 204L310 210L341 205L372 175L403 198L434 192L465 174L496 181L527 183L558 220L589 206L620 232L651 232L682 244L713 252L744 261L775 262L806 229L837 233L868 199L899 216L930 208L961 193L992 182L1023 193L1054 175L1085 190L1116 182L1147 217L1178 221L1209 244L1240 229V430Z" />
+<path fill="#325885" d="M0 430V233L0 270L31 273L62 267L93 247L124 245L155 246L186 227L217 228L248 229L279 207L310 236L341 246L372 235L403 248L434 247L465 274L496 271L527 287L558 299L589 298L620 261L651 280L682 247L713 253L744 232L775 235L806 206L837 217L868 212L899 215L930 218L961 233L992 249L1023 269L1054 276L1085 280L1116 284L1147 296L1178 289L1209 260L1240 255V430Z" />
+<path fill="#254578" d="M395 407L744 178L777 200L872 88L1099 310L1200 205V420Z" />
+<path fill="#fff8e9" d="M770 211L872 88L1019 232L902 166L922 212L858 152L861 181L833 169Z" />
+<path fill="#a5c5f4" d="M872 88L807 316L858 152L864 184L830 159Z" />
+<path fill="#153263" d="M0 430V310L0 315L31 320L62 347L93 357L124 351L155 364L186 349L217 336L248 350L279 319L310 330L341 315L372 290L403 307L434 283L465 300L496 310L527 303L558 319L589 314L620 333L651 355L682 354L713 361L744 348L775 361L806 343L837 322L868 318L899 309L930 315L961 300L992 295L1023 299L1054 310L1085 292L1116 318L1147 328L1178 327L1209 325L1240 334V430Z" />
+<path fill="#0c2347" d="M0 430V347L0 384L31 369L62 378L93 367L124 361L155 338L186 349L217 344L248 331L279 326L310 336L341 356L372 343L403 368L434 375L465 365L496 378L527 385L558 383L589 395L620 375L651 375L682 368L713 355L744 353L775 329L806 331L837 342L868 321L899 342L930 359L961 365L992 363L1023 381L1054 376L1085 372L1116 383L1147 401L1178 381L1209 366L1240 369V430Z" />
+<g transform="translate(1060 111) rotate(0) scale(1)" opacity="1">
+<g class="float">
+<ellipse cx="0" cy="0" rx="55" ry="60" fill="#d33a36"/>
+<ellipse cx="0" cy="0" rx="40" ry="60" fill="#fff8e9"/>
+<ellipse cx="0" cy="0" rx="21" ry="60" fill="#f95538"/>
+<path fill="#c63336" d="M-42 38L-10 76H10L42 38L0 58Z" />
+<rect x="-10" y="80" width="20" height="14" fill="#161521"/>
+</g>
+</g>
+<g class="cloud">
+<g transform="translate(547 95) rotate(0) scale(0.95)" opacity="1">
+<g transform="translate(22 25) rotate(-3) scale(0.4)" opacity="1">
+<g class="wing0">
+<path fill="#fff8e9" d="M-18 -6Q-6 -6 0 0Q7 -10 20 -9Q8 -6 0 4Q-9 -4 -18 -6" />
+</g>
+</g>
+<g transform="translate(7 12) rotate(9) scale(0.3)" opacity="1">
+<g class="wing1">
+<path fill="#fff8e9" d="M-18 -6Q-6 -6 0 0Q7 -10 20 -9Q8 -6 0 4Q-9 -4 -18 -6" />
+</g>
+</g>
+<g transform="translate(182 4) rotate(-5) scale(0.5)" opacity="1">
+<g class="wing2">
+<path fill="#fff8e9" d="M-18 -6Q-6 -6 0 0Q7 -10 20 -9Q8 -6 0 4Q-9 -4 -18 -6" />
+</g>
+</g>
+<g transform="translate(140 54) rotate(-15) scale(0.7)" opacity="1">
+<g class="wing0">
+<path fill="#fff8e9" d="M-18 -6Q-6 -6 0 0Q7 -10 20 -9Q8 -6 0 4Q-9 -4 -18 -6" />
+</g>
+</g>
+<g transform="translate(112 39) rotate(-2) scale(0.3)" opacity="1">
+<g class="wing1">
+<path fill="#fff8e9" d="M-18 -6Q-6 -6 0 0Q7 -10 20 -9Q8 -6 0 4Q-9 -4 -18 -6" />
+</g>
+</g>
+<g transform="translate(1 48) rotate(11) scale(0.3)" opacity="1">
+<g class="wing2">
+<path fill="#fff8e9" d="M-18 -6Q-6 -6 0 0Q7 -10 20 -9Q8 -6 0 4Q-9 -4 -18 -6" />
+</g>
+</g>
+<g transform="translate(220 8) rotate(-2) scale(0.6)" opacity="1">
+<g class="wing0">
+<path fill="#fff8e9" d="M-18 -6Q-6 -6 0 0Q7 -10 20 -9Q8 -6 0 4Q-9 -4 -18 -6" />
+</g>
+</g>
+<g transform="translate(134 17) rotate(-1) scale(0.8999999999999999)" opacity="1">
+<g class="wing1">
+<path fill="#fff8e9" d="M-18 -6Q-6 -6 0 0Q7 -10 20 -9Q8 -6 0 4Q-9 -4 -18 -6" />
+</g>
+</g>
+</g>
+</g>
+<rect x="0" y="0" width="1200" height="420" fill="url(#shade)"/>
+<text x="53" y="66" fill="#fff8e9" font-family="Arial, sans-serif" font-size="17" letter-spacing="3" font-weight="700">SHIRAKAWA   /   FM</text>
+<rect x="299" y="58" width="63" height="1" fill="#fff8e9"/>
+<text x="381" y="66" fill="#ffdf91" font-family="Arial, sans-serif" font-size="16" letter-spacing="2" font-weight="700">VOL. 06</text>
+<text x="48" y="224" fill="#fff8e9" font-family="Arial, sans-serif" font-size="87" letter-spacing="-3" font-weight="800">Bing Rewards</text>
+<text x="55" y="275" fill="#fff8e9" font-family="Microsoft YaHei, sans-serif" font-size="28" letter-spacing="1" font-weight="500">每日任务  /  Windows 桌面端</text>
+<g transform="translate(55 350)">
+<path d="M23 -23a23 23 0 1 1 -.1 0" stroke="#ffdf91" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<g class="cue0">
+<path d="M23 0v-15" stroke="#fff8e9" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M23 0l10 4" stroke="#fff8e9" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="66" y="9" font-family="Arial, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" fill="#fff8e9">任务计划</text>
+<path d="M192 0h44" stroke="#fff8e9" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<g class="cue1">
+<path d="M201 -6l9 10 18 -21" stroke="#ffdf91" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/>
+</g>
+<path d="M267 0h44" stroke="#fff8e9" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<g class="cue2">
+<path d="M276 -6l9 10 18 -21" stroke="#ffdf91" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/>
+</g>
+<path d="M342 0h44" stroke="#fff8e9" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<g class="cue3">
+<path d="M351 -6l9 10 18 -21" stroke="#ffdf91" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/>
+</g>
+</g>
+<rect width="100%" height="100%" filter="url(#grain)" opacity=".1"/>
+</svg>
